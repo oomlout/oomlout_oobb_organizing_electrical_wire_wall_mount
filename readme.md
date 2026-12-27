@@ -1,5 +1,19 @@
 # OOBB wire wall mounts
 
+<!-- workshop:start -->
+Keep parallel cables spaced along a mounting surface. Choose the profile by jacket shape and maximum outside diameter.
+
+[Example design](parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_6_wire_diameter_extra/) · [Print project](parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_6_wire_diameter_extra/working.3mf) · [Print layout](parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_6_wire_diameter_extra/3dpr.stl) · [Offline guide](parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_6_wire_diameter_extra/assembly/assembly_instructions.html) · [Assembly PDF](parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_6_wire_diameter_extra/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![a four-cable run](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*Two matching clamps carry four cable runs on 10 mm centres. OOMP M3 countersunk heads sit flush with the upper halves.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Measure the cable jackets without compressing them. This example is the four-way 6 mm round version.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 Fix the base to a support, lay the cables across the grooves and screw down the cover. Each print file contains both halves of one holder.
 
 [Choose a holder](#choose-a-holder) | [Measurements and downloads](sizes.csv) | [Combined P1S projects](output/main/) | [Build instructions](CATALOGUE_BUILD.md)

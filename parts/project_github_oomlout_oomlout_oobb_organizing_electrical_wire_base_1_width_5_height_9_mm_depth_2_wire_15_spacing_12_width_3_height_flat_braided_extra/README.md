@@ -1,5 +1,9 @@
 # Straight 1 x 5 x 9 mm deep - 2 x 12 x 3 flat
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
+<!-- workshop:end -->
+
 [Size picker](https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount#choose-a-holder) | [Both halves](3dpr.stl) | [P1S project](working.3mf) | [OpenSCAD](3dpr.scad) | [Label](label_oomp.svg)
 
 [Assembly PDF](assembly/assembly_instructions.pdf) | [Download offline guide](https://raw.githubusercontent.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_2_wire_15_spacing_12_width_3_height_flat_braided_extra/assembly/assembly_instructions.html) | [Parts CSV](assembly/parts.csv)

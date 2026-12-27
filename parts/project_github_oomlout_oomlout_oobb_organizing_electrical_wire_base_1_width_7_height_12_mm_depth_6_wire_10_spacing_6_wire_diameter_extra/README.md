@@ -1,5 +1,9 @@
 # Straight 1 x 7 x 12 mm deep - 6 x 6 mm round
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
+<!-- workshop:end -->
+
 [Size picker](https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount#choose-a-holder) | [Both halves](3dpr.stl) | [P1S project](working.3mf) | [OpenSCAD](3dpr.scad) | [Label](label_oomp.svg)
 
 [Assembly PDF](assembly/assembly_instructions.pdf) | [Download offline guide](https://raw.githubusercontent.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_7_height_12_mm_depth_6_wire_10_spacing_6_wire_diameter_extra/assembly/assembly_instructions.html) | [Parts CSV](assembly/parts.csv)
