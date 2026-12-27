@@ -1,6 +1,8 @@
 # Straight 2 x 3 x 9 mm deep - 1 x 6 mm round
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
 <!-- workshop:end -->
 

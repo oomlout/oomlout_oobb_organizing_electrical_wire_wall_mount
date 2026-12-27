@@ -1,6 +1,10 @@
 # Straight 1 x 5 x 12 mm deep - 4 x 6 mm round
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+
+**Before you print** — Measure the cable jackets without compressing them. This example is the four-way 6 mm round version.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
 <!-- workshop:end -->
 

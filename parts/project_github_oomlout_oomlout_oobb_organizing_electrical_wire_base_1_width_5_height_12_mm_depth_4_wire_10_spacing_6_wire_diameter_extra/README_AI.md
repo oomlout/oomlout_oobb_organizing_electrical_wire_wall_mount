@@ -41,7 +41,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_6_wire_diameter_extra` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Confirm the number of paths and their pitch in both halves. Check the selected profile and closure depth before fitting cables.
+**Check the result** — Confirm the number of paths and their pitch in both halves. Check the selected profile and closure depth before fitting cables. Measure the cable jackets without compressing them. This example is the four-way 6 mm round version.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 2 indexed pieces](part_1/)
 <!-- workshop:end -->

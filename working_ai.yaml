@@ -1,0 +1,105 @@
+# Edit descriptions and links here. Dimensions belong in the design records.
+# Project paths start at the root. Part and AI links start at parts/<full-id>/.
+project:
+  title: OOBB wire wall mounts
+  featured: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_6_wire_diameter_extra
+  purpose: Keep parallel cables spaced along a mounting surface. Choose the profile by jacket shape and maximum
+    outside diameter.
+  photo: null
+  scene:
+    alt: a four-cable run
+    image: showcase/in-use.jpg
+    file: showcase/workshop.blend
+    caption: Two matching clamps carry four cable runs on 10 mm centres. OOMP M3 countersunk heads sit flush with
+      the upper halves.
+  check: Measure the cable jackets without compressing them. This example is the four-way 6 mm round version.
+  links:
+    - label: Example design
+      path: parts/{id}/
+    - label: Print project
+      path: parts/{id}/working.3mf
+    - label: Print layout
+      path: parts/{id}/3dpr.stl
+    - label: Offline guide
+      path: parts/{id}/assembly/assembly_instructions.html
+    - label: Assembly PDF
+      path: parts/{id}/assembly/assembly_instructions.pdf
+    - label: Browse sizes
+      path: navigation_oobb/
+  credits:
+    - label: OOBB system
+      url: https://github.com/oomlout/oomlout_oobb_version_5
+    - label: OOMP hardware sources
+      path: showcase/SOURCES.md
+  notice: AI-generated CAD illustration. Check physical fit before use.
+
+part:
+  links:
+    - label: Offline assembly guide (HTML)
+      path: assembly_instructions.html
+      optional: true
+    - label: Full assembly guide (PDF)
+      path: assembly_instructions.pdf
+      optional: true
+    - label: Offline assembly guide (HTML)
+      path: assembly/assembly_instructions.html
+      optional: true
+    - label: Full assembly guide (PDF)
+      path: assembly/assembly_instructions.pdf
+      optional: true
+    - label: Cut sheet (PDF)
+      path: cutting.pdf
+      optional: true
+    - label: Cut list (CSV)
+      path: cut_list.csv
+      optional: true
+    - label: Print project
+      path: working.3mf
+      optional: true
+    - label: Native STL
+      path: 3dpr_solidcraft.stl
+      optional: true
+    - label: Print layout
+      path: 3dpr.stl
+      optional: true
+
+ai:
+  edit: Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
+  verify: Confirm the number of paths and their pitch in both halves. Check the selected profile and closure depth
+    before fitting cables.
+  source: To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository
+    root. This updates published files and can also refresh shared indexes.
+  instructions:
+    scad: Run from the repository root with Python 3.12 and OpenSCAD on PATH. The output goes to `build/recreate/`
+      under this ID. This exports the committed geometry. Use the source workflow below after changing parameters.
+    assembly: This is an assembled view. Use the separate cutting and bracket files for fabrication.
+  links:
+    - label: Layout SCAD
+      path: 3dpr.scad
+      optional: true
+    - label: Layout STL
+      path: 3dpr.stl
+      optional: true
+    - label: Native print mesh
+      path: 3dpr_solidcraft.stl
+      optional: true
+    - label: Printer project
+      path: working.3mf
+      optional: true
+    - label: Plate assignments
+      path: plates.yaml
+      optional: true
+    - label: Fit checks
+      path: checks.json
+      optional: true
+    - label: Cut sheet
+      path: cutting.pdf
+      optional: true
+    - label: Assembly PDF
+      path: assembly/assembly_instructions.pdf
+      optional: true
+
+# Optional full-ID fields include use, check, verify, source, links and ai_links.
+overrides:
+  ? project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_6_wire_diameter_extra
+  : check: Measure the cable jackets without compressing them. This example is the four-way 6 mm round version.
