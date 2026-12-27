@@ -1,0 +1,3 @@
+# 3D files
+
+- [3dpr.stl](../../../../../../../scad_output/base_2_width_5_height_9_mm_depth_5_wire_7.5_spacing_6_wire_diameter_extra/3dpr.stl)
