@@ -1,0 +1,44 @@
+[
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra",
+    "index": 1,
+    "role": "lower",
+    "name": "Lower half",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/5gp8rn_1",
+      "bip": "https://oom.lt/bip/metal_edge_weird_cup_1",
+      "md5": "https://oom.lt/md5/8c08cb_1",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra_1"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both halves split face down. Check bridging in the bore. The two halves need an external holder to stay together.",
+    "png_sha256": "0321cdc930b86aee9edeaaa4604e55a7cc2cc7ca6976646c543bf2d1fd40a7c7",
+    "stl_sha256": "d2978a97d821b12b4c41874b74b0eec40fef4776357cf3603affe667edd9c76e",
+    "scad_sha256": "dac2c8f5be5fae9436b1f2d7e8437bf3e1cd6493bc20f9d2aaa7f77edbee744b"
+  },
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra",
+    "index": 2,
+    "role": "upper",
+    "name": "Upper half",
+    "folder": "part_2",
+    "step": 2,
+    "links": {
+      "a": "https://oom.lt/a/5gp8rn_2",
+      "bip": "https://oom.lt/bip/metal_edge_weird_cup_2",
+      "md5": "https://oom.lt/md5/8c08cb_2",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra_2"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print both halves split face down. Check bridging in the bore. The two halves need an external holder to stay together.",
+    "png_sha256": "45a36951820c83cadb3ab456c7873c570c2bb92efd21568524aa0ab84ff2463b",
+    "stl_sha256": "acc7ec19ac55ec3bc27d8a229c6559bdfdc30fe84ff9c63098876758c39396c3",
+    "scad_sha256": "eb7ac43e402d86d008b8f4ef90ab82cc2c70d89c87ef074caf56dc1ec4cacfbf"
+  }
+]

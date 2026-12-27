@@ -1,0 +1,1821 @@
+project: OOBB wire wall mounts
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 68
+files:
+- file: working.3mf
+  sha256: 94444d57cb8b6da5bd79bfbffc8e392ea0f4781e9fb1db435efd82e45dd11a8f
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_12_mm_depth_1_wire_7_5_spacing_6_wire_diameter_extra
+    name: Straight 1 x 3 x 12 mm deep - 1 x 6 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_12_mm_depth_1_wire_7_5_spacing_6_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_12_mm_depth_1_wire_7_5_spacing_6_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - d4edbd26a6c8c4217622772561794cf34c184e0a6431a68e69cac9c78ce5997f
+    - 535f35e598f710989593c63e928ce5aad76b9f00111ae85b0217b84c1be1af87
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_12_mm_depth_1_wire_7_5_spacing_7_wire_diameter_extra
+    name: Straight 1 x 3 x 12 mm deep - 1 x 7 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_12_mm_depth_1_wire_7_5_spacing_7_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_12_mm_depth_1_wire_7_5_spacing_7_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 4e90a1527cdf7bbd2abad9c70f840b86abcfabcf996f3f48419b99af8167b0b4
+    - f3d129e1714adb3a42fc191c69d2686c721ec846bd51fbf471a41ee01b2b16b9
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_12_mm_depth_1_wire_7_5_spacing_8_wire_diameter_extra
+    name: Straight 1 x 3 x 12 mm deep - 1 x 8 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_12_mm_depth_1_wire_7_5_spacing_8_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_12_mm_depth_1_wire_7_5_spacing_8_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 4324ac6130ff7a699394040056a24ef79d9dbb65221668e989885416af67b10d
+    - f595312c687d7301a4eaf7085e87560e6fc5c5a536836d712bb844235d37fd57
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra
+    name: Straight 1 x 3 x 9 mm deep - 1 x 12 x 3 flat
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra/part_2/3dpr.stl
+    source_sha256:
+    - 899b2cb9b23cbfbd87ebde93bfa1e571ead7ddaa94668cf7a17226de39759a0a
+    - 016a3371016ad4b912e0a1879b01235558211ab5afda36884c507f208e464460
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_5_wire_diameter_extra
+    name: Straight 1 x 3 x 9 mm deep - 1 x 4.5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 22996a938be2dbb9aec0ff9959e4bfa048d1fb4f513a552b3a2bce4b4c51322b
+    - 812f4e45620220be32aca7edb369f0c0aca88327a29e1ad3dcf064f8732ffd44
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_wire_diameter_extra
+    name: Straight 1 x 3 x 9 mm deep - 1 x 4 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 6bdeddd2ebf25155c4b96c4a21560035b1beceee282d2fad852b4537e347e22b
+    - caf1b08fe5e2582770b48a279ce41ec501f7e13cd0d86c9e95e15abbc96d095b
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_7_5_spacing_5_wire_diameter_extra
+    name: Straight 1 x 3 x 9 mm deep - 1 x 5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_7_5_spacing_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_7_5_spacing_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 18d73d8d89480e426346a0540a3b1fa511e731db4f6c2d1834e73299130a9a20
+    - 90b8e4e95e83cdb341d2108f2821a685e952380d3f95f106916f7bf0ecc2bf97
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_7_5_spacing_6_wire_diameter_extra
+    name: Straight 1 x 3 x 9 mm deep - 1 x 6 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_7_5_spacing_6_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_9_mm_depth_1_wire_7_5_spacing_6_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - ac9fe7334cbe52d149c511703435595656f5b45a1a079772e134d4ad6310d809
+    - cc34ecd0e40ade52cd08130a19056a6f47709605012876d3666cad4e0086110e
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_4_5_wire_diameter_extra
+    name: Straight 1 x 4 x 12 mm deep - 2 x 4.5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_4_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_4_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 5b16a6790d26ae09fa1c381da4afa88b8a7284ec021322bc63e807df5bc08f3f
+    - be9d76ee1a9348df5ebc38db52aca9f1bf202a6173f663e3e2d9a3eadcf6204e
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+- file: working_2.3mf
+  sha256: 6ee0489a07483c3d87e6682b5dbf1e51f37f8147e2f79f9173ec2bd2cb2947d3
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_4_wire_diameter_extra
+    name: Straight 1 x 4 x 12 mm deep - 2 x 4 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_4_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_4_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 51ee0297395987c84b6fe84288e682037471d8db037100660905e9a68c1a8ee5
+    - a8ce0518f1dde6a9e2dffd3ff7ee664018464820e45b5e5e66ba80fb4c12bf60
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_5_wire_diameter_extra
+    name: Straight 1 x 4 x 12 mm deep - 2 x 5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - b24761573ee6f219181573b53fc4cdbf7edb3e81da028fc0ef6d6f85c68fe2ef
+    - 1acc7c9270ebd9f5015f47ba2faa8ee09d164ad7918cdf236139d2b524c5044f
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_6_wire_diameter_extra
+    name: Straight 1 x 4 x 12 mm deep - 2 x 6 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_6_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_6_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - d7fedaed89dd09e096f21cb83a850bb2adeae6f82cb8823d160b4ea1c260e7a3
+    - af69e36d06bafee3c6504c853d439137713f8d21abca725e878a961da4c2a7e6
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_7_wire_diameter_extra
+    name: Straight 1 x 4 x 12 mm deep - 2 x 7 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_7_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_7_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 2909e5a35c0d12d118b7fdfed6e534615c786b10ae82ff14fd09697a363acb54
+    - 727c2e4a54df93f96fc8e20dae1ebd2ddc1ab209d6e78241b56edbe7d5932df3
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_8_wire_diameter_extra
+    name: Straight 1 x 4 x 12 mm deep - 2 x 8 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_8_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_8_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 28810a809aa42ab352a18b7f59cc6f59d09428f9620ac7b24b7c2a1089e315b1
+    - 4c46a59813a8873d38e17000cb15d8a5aecd34563827887806525438b8672cd8
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_3_wire_10_spacing_6_wire_diameter_extra
+    name: Straight 1 x 5 x 12 mm deep - 3 x 6 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_3_wire_10_spacing_6_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_3_wire_10_spacing_6_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 1dd3cf05e9d0e363de6c0f482736b66b34c6ca10fe3e43ef1fc35ba58bf37637
+    - 9a9567e5a33951bb844085d560ed88c5866d64eab923e8a0cf090823f481cc67
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_3_wire_10_spacing_7_wire_diameter_extra
+    name: Straight 1 x 5 x 12 mm deep - 3 x 7 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_3_wire_10_spacing_7_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_3_wire_10_spacing_7_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 24809015b9e1a6957296377a398ee0df5fbc5a14a0694573e8112029c3060094
+    - 3f8a927dc3c6e306e8d391502cd7a0cb3cebaa015c8ff3601b4bf750dcc52f3d
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 8
+    catalogue_plate: 17
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_3_wire_10_spacing_8_wire_diameter_extra
+    name: Straight 1 x 5 x 12 mm deep - 3 x 8 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_3_wire_10_spacing_8_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_3_wire_10_spacing_8_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 97b9a0fd08a9030155b3822ca6d3a40150e0e4eac59ffbdbd8205d7d6e4077a5
+    - a5b613faeb5cf98cd97c3517e7e674d28d197d36a369600fc17431d807e0f080
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 9
+    catalogue_plate: 18
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_4_5_wire_diameter_extra
+    name: Straight 1 x 5 x 12 mm deep - 4 x 4.5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_4_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_4_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 084847adb6907da197978741f5a7f42eab077b35f854fa11627ff2eeffb1705b
+    - ffa6baf2d3323645fb14ad5fd5b84803183cbdae535c280775a70789626604d3
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+- file: working_3.3mf
+  sha256: 1c0deb96f97e3d1d46f73d23468ece0051fc077d812f799c34295c233b44fc1f
+  plates:
+  - plate: 1
+    catalogue_plate: 19
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_4_wire_diameter_extra
+    name: Straight 1 x 5 x 12 mm deep - 4 x 4 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_4_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_4_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 6966653a052e571cb4f0a8450a8c429cea01b7c9f0abecc382041d6d75e093d1
+    - 3f435c9d199c4c6de26d693df8786922b000445e064d38a0c4375d87071714f5
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 2
+    catalogue_plate: 20
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_5_wire_diameter_extra
+    name: Straight 1 x 5 x 12 mm deep - 4 x 5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - cb17b0eea776674e8e69739fd19d11dabe3559e642bc748d0010581f8ab44131
+    - 641db898dbcb3de10e42c3944942cb27c19b2a20d8c58ecd01a21dbf3b90697b
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 3
+    catalogue_plate: 21
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_6_wire_diameter_extra
+    name: Straight 1 x 5 x 12 mm deep - 4 x 6 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_6_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_6_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 6141f2038da31cc26e49ef65dc8616a75d60ae975534810cd12d2d1639840ac3
+    - 616560176a7a4ec4da2d884db1d03a2f4c4f7247b882bcffa8484b19acdb8264
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 4
+    catalogue_plate: 22
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_7_wire_diameter_extra
+    name: Straight 1 x 5 x 12 mm deep - 4 x 7 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_7_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_7_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 3ed915b3fbcd6fd1ad706643f7104d932dfa6b82d0643979b920f22fad9c35e6
+    - b09f5dbc49907c8bc3f148c16a7de7b91ffdcc5f056a13c012756bc7e83dcfe3
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_8_wire_diameter_extra
+    name: Straight 1 x 5 x 12 mm deep - 4 x 8 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_8_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_4_wire_10_spacing_8_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 7f2967558eeaecdb523586556c0634e9268db3868e72f81dd264a29ae2672175
+    - 119972c15935247d84b64f918d57be324debdfb8f0c788bcd345b3dbd8a090fd
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_2_wire_15_spacing_12_width_3_height_flat_braided_extra
+    name: Straight 1 x 5 x 9 mm deep - 2 x 12 x 3 flat
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_2_wire_15_spacing_12_width_3_height_flat_braided_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_2_wire_15_spacing_12_width_3_height_flat_braided_extra/part_2/3dpr.stl
+    source_sha256:
+    - 7b684dce1d9b0d06362a1b8f8c49dd74501a8c6cab51c381257084b9c55511bc
+    - 0806850fcbd5068741d0126dea617b27ac32029776099f8d285975dfeee4baaf
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_5_wire_7_5_spacing_4_5_wire_diameter_extra
+    name: Straight 1 x 5 x 9 mm deep - 5 x 4.5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_5_wire_7_5_spacing_4_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_5_wire_7_5_spacing_4_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - ca6b47fd645ed04afd889184dee5d92a2be70690c61428f8a7fefd25b07b1533
+    - a57c64c17e71a2c1855d95608b80d4249f34e585578a8ef121d89e87333f7651
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_5_wire_7_5_spacing_4_wire_diameter_extra
+    name: Straight 1 x 5 x 9 mm deep - 5 x 4 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_5_wire_7_5_spacing_4_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_5_wire_7_5_spacing_4_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 92f8ff74df8cdb81751a8ed3f822e843ef34ecefa3bf1dd65b671fba27ae5a91
+    - 889dbfe6c738c474de6077967d9330186b98b9f709c920b2c77c800318be43e7
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_5_wire_7_5_spacing_5_wire_diameter_extra
+    name: Straight 1 x 5 x 9 mm deep - 5 x 5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_5_wire_7_5_spacing_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_5_wire_7_5_spacing_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - c9021e3e696b62bf0737559978ff37ce8aebc829b007a0ef18d9251f2ead8c52
+    - 31d63c850b7b49bfa8dae009a27e6b33fdf0e3a381e5cab28883b3f057d856fa
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+- file: working_4.3mf
+  sha256: f2fe9ba7e5bee2843a988afc893f6a2d19f06bdae98a49a6a94c606ad0aa2006
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_5_wire_7_5_spacing_6_wire_diameter_extra
+    name: Straight 1 x 5 x 9 mm deep - 5 x 6 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_5_wire_7_5_spacing_6_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_9_mm_depth_5_wire_7_5_spacing_6_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - e4fe07b6cdb3d7edd64cdb42adda7efe9eb82c4016c8b87eeb2495c7047b7da3
+    - 4e602a5f3d572c16065c5a677763ec28b1077f91237958f82e24d3b55c31b47d
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_7_height_12_mm_depth_6_wire_10_spacing_6_wire_diameter_extra
+    name: Straight 1 x 7 x 12 mm deep - 6 x 6 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_7_height_12_mm_depth_6_wire_10_spacing_6_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_7_height_12_mm_depth_6_wire_10_spacing_6_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 959e3e52de8089b5f6672e6a638ae47e04f805135f881ffd965d5a616b7a4a58
+    - a3d810aaad75d6314d2606a074a51e34861c06937ce80ba0447f7277d33ae6aa
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_7_height_12_mm_depth_6_wire_10_spacing_7_wire_diameter_extra
+    name: Straight 1 x 7 x 12 mm deep - 6 x 7 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_7_height_12_mm_depth_6_wire_10_spacing_7_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_7_height_12_mm_depth_6_wire_10_spacing_7_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - efaf0a1762586e944bf1138944eeeb7e8af9719966932d0f11132c984aab4eda
+    - b474a578eefe83f57d851313d6b234c6cd60976ecd32ff2ee58ffa4f18f9850e
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_7_height_12_mm_depth_6_wire_10_spacing_8_wire_diameter_extra
+    name: Straight 1 x 7 x 12 mm deep - 6 x 8 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_7_height_12_mm_depth_6_wire_10_spacing_8_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_7_height_12_mm_depth_6_wire_10_spacing_8_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 9014261ea6dcb8acff3f966936cfb775542144e8f37f72036e0de07b966cf119
+    - e9608f3cea16c59937aee18630841648600eedb34ea60d80f442b9220262d557
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_12_mm_depth_1_wire_7_5_spacing_6_wire_diameter_extra
+    name: Straight 2 x 3 x 12 mm deep - 1 x 6 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_12_mm_depth_1_wire_7_5_spacing_6_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_12_mm_depth_1_wire_7_5_spacing_6_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 5d0330ff95c159b2fcea004ede038d119a306e784e9e1f5d9ce1f63f5158bdd8
+    - b9261531e4d854d807b83083cd46885eef75437e37044f7fdc890627621750c5
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 6
+    catalogue_plate: 33
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_12_mm_depth_1_wire_7_5_spacing_7_wire_diameter_extra
+    name: Straight 2 x 3 x 12 mm deep - 1 x 7 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_12_mm_depth_1_wire_7_5_spacing_7_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_12_mm_depth_1_wire_7_5_spacing_7_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 6fefca78061079c3d63999929ebef5a658cf03156e8090318c4527e6b3923a43
+    - 9e62900136aa34f0ec2185788614e82b4055603d5e1d5aad6eb8e86ef152de7e
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 7
+    catalogue_plate: 34
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_12_mm_depth_1_wire_7_5_spacing_8_wire_diameter_extra
+    name: Straight 2 x 3 x 12 mm deep - 1 x 8 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_12_mm_depth_1_wire_7_5_spacing_8_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_12_mm_depth_1_wire_7_5_spacing_8_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 83697113f1ff83351b719c68603111d3d43461fd04808358e3ac5ba1756c55e3
+    - f8c81871ca91c2e36e46590bc30c8b77d8af52810ea2a6ace841e395e1883f27
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 8
+    catalogue_plate: 35
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra
+    name: Straight 2 x 3 x 9 mm deep - 1 x 12 x 3 flat
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra/part_2/3dpr.stl
+    source_sha256:
+    - 1bcd333205197cb1ad9bb06601fa8eae92cb722227488f38dfc24fac46bd5163
+    - 8545feb8019728bc0600c4d609c124464371cbdef099228e31f2ec7d125534b9
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 9
+    catalogue_plate: 36
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_5_wire_diameter_extra
+    name: Straight 2 x 3 x 9 mm deep - 1 x 4.5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 236da0bf3633f63ef0838e9a05b275ca7b7c46fcf8473ccb127b92db28e6a20a
+    - cd63f86e523471da4ac21d08a2600708898a85ed64762d7bbc93e22b15b2db94
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+- file: working_5.3mf
+  sha256: 767fb158e0c64010ac293aceb4c8b68da3cc2d954836773cea1ed2482fedbda7
+  plates:
+  - plate: 1
+    catalogue_plate: 37
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_wire_diameter_extra
+    name: Straight 2 x 3 x 9 mm deep - 1 x 4 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 6223ebd6b0fde31a16348740827183ccaa16810bdd9f021e82c5e3ad66805e79
+    - 50b51f6be5d7eff5a1d004ab4c2bcd8499e114af472fc2c0345c68f885f5c503
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 2
+    catalogue_plate: 38
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_5_wire_diameter_extra
+    name: Straight 2 x 3 x 9 mm deep - 1 x 5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 8362002cad215e897785425ab773c0c10bc168ef98777476c2c7f36029030e62
+    - 05523b937ae8618bf70f38afdc9d975bcb12c2151b5706763d6e782c58fbd713
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 3
+    catalogue_plate: 39
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_6_wire_diameter_extra
+    name: Straight 2 x 3 x 9 mm deep - 1 x 6 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_6_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_6_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 1a9e4bd8c48b475ecbc406d014f0d0c4e73aacac067420072233394cd1731b5f
+    - 502098d8c83362a48549e2c01eed95eb2503e1f4c996ad5afde919034eb887d2
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 4
+    catalogue_plate: 40
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_4_5_wire_diameter_extra
+    name: Straight 2 x 4 x 12 mm deep - 2 x 4.5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_4_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_4_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 2422799fa46f0b6cbdf1be17a5daaee33e19e87b2b3637c27f714b19648e0f88
+    - f526afedfa6baa3e070a4cf52f9d7877f6bed9bf43f8db10da58411e51675da7
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 5
+    catalogue_plate: 41
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_4_wire_diameter_extra
+    name: Straight 2 x 4 x 12 mm deep - 2 x 4 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_4_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_4_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - cd48d6b9e455a40a56eaab7dac80c1aa1d81a6665d0122275e469c7815241ae9
+    - 429d169a27415273e3bbc1bd8bf644c827e989c78a5e6eb70dfee9f99d090377
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 6
+    catalogue_plate: 42
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_5_wire_diameter_extra
+    name: Straight 2 x 4 x 12 mm deep - 2 x 5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - b82a4d6f9f07d98938703954f8ef5c92abd9a57da491659050b4f85a222bb8f0
+    - 762299d7d09365cc4dfff6b98447c8ca3b4fe0fec8e1de7531cebafc51c2ba89
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 7
+    catalogue_plate: 43
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_6_wire_diameter_extra
+    name: Straight 2 x 4 x 12 mm deep - 2 x 6 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_6_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_6_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 49727ead4de326a4ffbc45917629eb58b2e5487f302af96873b92f9c57203508
+    - 826cab79a6e09b81753d4f65843cf3b5ee884491d4fc6cfa7ee0343c43900969
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 8
+    catalogue_plate: 44
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_7_wire_diameter_extra
+    name: Straight 2 x 4 x 12 mm deep - 2 x 7 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_7_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_7_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - ea6296e12d630aeb5a7557819fb6fbac44803030a1718ce0cc6370faef0206e0
+    - d4fe598dc36129b729cc8587f17d43ecbeb0560063e012b6c3c03d40763eebba
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 9
+    catalogue_plate: 45
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_8_wire_diameter_extra
+    name: Straight 2 x 4 x 12 mm deep - 2 x 8 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_8_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_4_height_12_mm_depth_2_wire_7_5_spacing_8_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 83b3585e4506a5511fd65587f0ab7d71c98eda93aefc659798c699af2ef93bf5
+    - 847f1a26a5b5deb675b8877e12b0c15725a7f8820bdfb8bb63806b3b2ddd8644
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+- file: working_6.3mf
+  sha256: 90a3bf0f9016c82ee4b6023cf94cb18207efb69db297782729915dde5ca112c7
+  plates:
+  - plate: 1
+    catalogue_plate: 46
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_3_wire_10_spacing_6_wire_diameter_extra
+    name: Straight 2 x 5 x 12 mm deep - 3 x 6 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_3_wire_10_spacing_6_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_3_wire_10_spacing_6_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 3aaee45eb40ae0f88ccbb93d90ca8d3fa0cc29005a23ff1ae53009f1157ddfac
+    - 5159de92e06027da8ce7a6a75237886ba1239664e26eb0e352408b67cd7ddbb7
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 2
+    catalogue_plate: 47
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_3_wire_10_spacing_7_wire_diameter_extra
+    name: Straight 2 x 5 x 12 mm deep - 3 x 7 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_3_wire_10_spacing_7_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_3_wire_10_spacing_7_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 6757884b9a7e32402bbc9289e44f4a7d52f57eab48b729a24499c16f42c771e9
+    - 3de637859790c2163bd19a8101a5b3223edb4559f7ef2710af756f7a4f139458
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 3
+    catalogue_plate: 48
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_3_wire_10_spacing_8_wire_diameter_extra
+    name: Straight 2 x 5 x 12 mm deep - 3 x 8 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_3_wire_10_spacing_8_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_3_wire_10_spacing_8_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - a3883cd12f658940142ca89f06170522754b327883295ceb55a9a1d6ffd42a08
+    - a97f18b6f817c426c7de199b1ead6f57fe6e0121b57ac16998dfe4612aef3ad5
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 4
+    catalogue_plate: 49
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_4_5_wire_diameter_extra
+    name: Straight 2 x 5 x 12 mm deep - 4 x 4.5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_4_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_4_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 562c32ec0130031cd8746d9e3dbce0dc534a2d30bff66481e29228ae16db4280
+    - 645f6ec6b9c56a92c689ce819e4d1dcc13bc5aee324eb918a8206a5a2fccd18a
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 5
+    catalogue_plate: 50
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_4_wire_diameter_extra
+    name: Straight 2 x 5 x 12 mm deep - 4 x 4 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_4_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_4_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - b9aee681ba6e6594fb56dc10722a848c483d0a2d2129aee942e2b9014084cba6
+    - aca9471d17700a9a8a0b4a268cdd7489b799cf5af6d5b6e6e2f6c7769f9f6f24
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 6
+    catalogue_plate: 51
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_5_wire_diameter_extra
+    name: Straight 2 x 5 x 12 mm deep - 4 x 5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 6bd1e97931b1dccf6a6f93280e0128fd7060d089a558e516ffbab42ddca34ff8
+    - 7d712a24888ddd6581693df931e787817d4a467684e73584e9e5e81de43d9318
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 7
+    catalogue_plate: 52
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_6_wire_diameter_extra
+    name: Straight 2 x 5 x 12 mm deep - 4 x 6 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_6_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_6_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - cb2939b6758947bed12fd12e2855fa6b58a013920c8874fd7e232acf532773cb
+    - 783e23646c45c0f88b3a4176592cb5931047af003a8da35fcdc62588dfe8f446
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 8
+    catalogue_plate: 53
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_7_wire_diameter_extra
+    name: Straight 2 x 5 x 12 mm deep - 4 x 7 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_7_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_7_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 1611e131e4291ad0fec2c7ad5d86278742b07abaee226cf71d4647cfcb3a8c81
+    - 0ce2f57e1bbc385099908aa1c7014149ada5f2647b3522fbadfcccfbc8062292
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 9
+    catalogue_plate: 54
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_8_wire_diameter_extra
+    name: Straight 2 x 5 x 12 mm deep - 4 x 8 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_8_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_8_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 6b965814eb94e040ee3cf3bacf432b02ebb22d6bf39bc9f8f8edd9f38de6c632
+    - 4d8ddcc5d8e09e309da121f2e6eb9c313948c5c31425827214a97f95f414e4a0
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+- file: working_7.3mf
+  sha256: 1ae6086a36d9d35a10c650eb5d7b1821c1e923a24efb05a4605ff1f861ed27f1
+  plates:
+  - plate: 1
+    catalogue_plate: 55
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_2_wire_15_spacing_12_width_3_height_flat_braided_extra
+    name: Straight 2 x 5 x 9 mm deep - 2 x 12 x 3 flat
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_2_wire_15_spacing_12_width_3_height_flat_braided_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_2_wire_15_spacing_12_width_3_height_flat_braided_extra/part_2/3dpr.stl
+    source_sha256:
+    - 6b61f44a833728316e4be1942e07a71312b32e684bd7fa7ed9648e85eb34cf80
+    - a61ef1baae3b61a9f4e16f340a0256e87483bbfbec5d6e33d3954a64732f2745
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 2
+    catalogue_plate: 56
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_5_wire_7_5_spacing_4_5_wire_diameter_extra
+    name: Straight 2 x 5 x 9 mm deep - 5 x 4.5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_5_wire_7_5_spacing_4_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_5_wire_7_5_spacing_4_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 95c4b4d3ebd90b34101cb75724a7035a670571f551dab6f11dca340aa3cbc248
+    - 95b005484691115f3d588c0af34b0f7f316e50f2b20f818e78b7b567c8751bee
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 3
+    catalogue_plate: 57
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_5_wire_7_5_spacing_4_wire_diameter_extra
+    name: Straight 2 x 5 x 9 mm deep - 5 x 4 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_5_wire_7_5_spacing_4_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_5_wire_7_5_spacing_4_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 564c4024b13964c4c9660d0ab4aee90b0fd5baf8677abd73e516adcf25fef053
+    - f106506e5897846c48a147f72d5d2f4d27fb49686607e7b9f02ff82b801071c0
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 4
+    catalogue_plate: 58
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_5_wire_7_5_spacing_5_wire_diameter_extra
+    name: Straight 2 x 5 x 9 mm deep - 5 x 5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_5_wire_7_5_spacing_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_5_wire_7_5_spacing_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 62fecd98fb578414bfbf7306b9e3cb01276a6b5696d484c341ed6c774d67d1ac
+    - 88543d4142606ff8df063059885edd2114b357ba103b23d67910ecf03571db9b
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 5
+    catalogue_plate: 59
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_5_wire_7_5_spacing_6_wire_diameter_extra
+    name: Straight 2 x 5 x 9 mm deep - 5 x 6 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_5_wire_7_5_spacing_6_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_5_wire_7_5_spacing_6_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 24b01a94c6f4613ae81fff0106403eeaec749329e9deb80663330b0ddd958892
+    - 81180051f3268900f2570c6e4a3897ec560c653127d79df1616a2ec825f7a571
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 6
+    catalogue_plate: 60
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_7_height_12_mm_depth_6_wire_10_spacing_6_wire_diameter_extra
+    name: Straight 2 x 7 x 12 mm deep - 6 x 6 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_7_height_12_mm_depth_6_wire_10_spacing_6_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_7_height_12_mm_depth_6_wire_10_spacing_6_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 20ee61fefa53dc227c2a879dda669689a302f61b7207fa530fc4ef2e961dc372
+    - 08240ec9fcc9db1854999c75230f04afb2065619d471f39face72608d4c41ef8
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 7
+    catalogue_plate: 61
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_7_height_12_mm_depth_6_wire_10_spacing_7_wire_diameter_extra
+    name: Straight 2 x 7 x 12 mm deep - 6 x 7 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_7_height_12_mm_depth_6_wire_10_spacing_7_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_7_height_12_mm_depth_6_wire_10_spacing_7_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - f10f6d3cd85b2b215b298c50af5a4b44a7be0c4a2690b2e20e2ff67065c1a7a8
+    - 922d5e66fb11027538b2c08cd301848ff3b146ac05b9a664032c327339e1bb9c
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 8
+    catalogue_plate: 62
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_7_height_12_mm_depth_6_wire_10_spacing_8_wire_diameter_extra
+    name: Straight 2 x 7 x 12 mm deep - 6 x 8 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_7_height_12_mm_depth_6_wire_10_spacing_8_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_7_height_12_mm_depth_6_wire_10_spacing_8_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - d35444635c8e249954ec97f21444fb6b90e2786c348a9f531030903313b76da2
+    - a44f6227826cabccf6771a9c9b28bef017287eda49ce90d4dcdb03d571250303
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 9
+    catalogue_plate: 63
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_3_wire_inside_diameter_extra
+    name: Split insert - 3 mm bore
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_3_wire_inside_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_3_wire_inside_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - cfc9d5b7ee2f5a78a9575155288f268090441ce89a3c24c76fa8d3e7cd81a770
+    - afef9d499079d0bb221211e36a07d4c11c3ec4f5235eafd1d81a335bb08e834d
+    objects:
+    - name: Lower half
+      filament: 1
+    - name: Upper half
+      filament: 1
+    printed_pieces: 2
+    notes: Print both halves split face down. Check the small bore and thin wall.
+- file: working_8.3mf
+  sha256: 51c753b8c7e3caa3164009dc437a658b2325bd2e3726c46a756532490b9e6764
+  plates:
+  - plate: 1
+    catalogue_plate: 64
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_4_5_wire_inside_diameter_extra
+    name: Split insert - 4.5 mm bore
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_4_5_wire_inside_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_4_5_wire_inside_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 894b7d4de4f8f64ef1c41083b112d72324193a135aec5f780f38d49b07b5005e
+    - eed2350c79f700ca87f32a8ada49cd868d1c18618ccf9c01245d578c78c7aa83
+    objects:
+    - name: Lower half
+      filament: 1
+    - name: Upper half
+      filament: 1
+    printed_pieces: 2
+    notes: Print both halves split face down. Check the small bore and thin wall.
+  - plate: 2
+    catalogue_plate: 65
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_4_wire_inside_diameter_extra
+    name: Split insert - 4 mm bore
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_4_wire_inside_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_4_wire_inside_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 4ae1a9263cf57df02dcdc7a608fa0329f0d41c1888e86615b4b96c2319918af4
+    - f63b3143c8fe94c74d54921c5d6259b485547d77a2d8a10873c8a98fc8db44f3
+    objects:
+    - name: Lower half
+      filament: 1
+    - name: Upper half
+      filament: 1
+    printed_pieces: 2
+    notes: Print both halves split face down. Check the small bore and thin wall.
+  - plate: 3
+    catalogue_plate: 66
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra
+    name: Split insert - 6 mm bore
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - d2978a97d821b12b4c41874b74b0eec40fef4776357cf3603affe667edd9c76e
+    - acc7ec19ac55ec3bc27d8a229c6559bdfdc30fe84ff9c63098876758c39396c3
+    objects:
+    - name: Lower half
+      filament: 1
+    - name: Upper half
+      filament: 1
+    printed_pieces: 2
+    notes: Print both halves split face down. Check the small bore and thin wall.
+  - plate: 4
+    catalogue_plate: 67
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_ninety_degrees_1_width_5_height_12_mm_depth_5_wire_7_5_spacing_5_wire_diameter_extra
+    name: Corner 1 x 5 x 12 mm deep - 5 x 5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_ninety_degrees_1_width_5_height_12_mm_depth_5_wire_7_5_spacing_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_ninety_degrees_1_width_5_height_12_mm_depth_5_wire_7_5_spacing_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - b027adcf1adceeb418ed07d7ddd2cc5d677b5cb2dd9c5da726c52614ec5e3eb3
+    - 8527ed865638fdc84d90050110d622a7b0616528f390f3b2c6403ecddc9c6807
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+  - plate: 5
+    catalogue_plate: 68
+    part_id: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_ninety_degrees_2_width_5_height_12_mm_depth_5_wire_7_5_spacing_5_wire_diameter_extra
+    name: Corner 2 x 5 x 12 mm deep - 5 x 5 mm round
+    source_stls:
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_ninety_degrees_2_width_5_height_12_mm_depth_5_wire_7_5_spacing_5_wire_diameter_extra/part_1/3dpr.stl
+    - parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_ninety_degrees_2_width_5_height_12_mm_depth_5_wire_7_5_spacing_5_wire_diameter_extra/part_2/3dpr.stl
+    source_sha256:
+    - 427d40c331a73528f74ec7752684434f89c3685127f57fd5b71bbe547f683793
+    - 4d1d890b1b30618f87ecf3e0de6bfa6da08d383b4d1f4440c436e8eeece45e0a
+    objects:
+    - name: Wall base
+      filament: 1
+    - name: Cover
+      filament: 1
+    printed_pieces: 2
+    notes: Print the matched halves flat, with grooves facing up.
+makerworld:
+  design_type: Original
+  model_name: OOBB wire wall mounts
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB wire wall mounts · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_2.3mf
+    name: OOBB wire wall mounts · 10–18
+    description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_3.3mf
+    name: OOBB wire wall mounts · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_4.3mf
+    name: OOBB wire wall mounts · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_5.3mf
+    name: OOBB wire wall mounts · 37–45
+    description: Catalogue plates 37–45. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_6.3mf
+    name: OOBB wire wall mounts · 46–54
+    description: Catalogue plates 46–54. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_7.3mf
+    name: OOBB wire wall mounts · 55–63
+    description: Catalogue plates 55–63. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_8.3mf
+    name: OOBB wire wall mounts · 64–68
+    description: Catalogue plates 64–68. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+description: Two matching prints per plate. Choose one straight clamp, split insert
+  or corner mount.
+slice_validation:
+- file: working.3mf
+  sha256: 94444d57cb8b6da5bd79bfbffc8e392ea0f4781e9fb1db435efd82e45dd11a8f
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 628076
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 633377
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 652245
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 450499
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 481931
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 481669
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 482561
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 495130
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 657213
+    warnings: ''
+    pause_after_mm: []
+- file: working_2.3mf
+  sha256: 6ee0489a07483c3d87e6682b5dbf1e51f37f8147e2f79f9173ec2bd2cb2947d3
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 652608
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 658289
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 659426
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 654348
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 647491
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 735934
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 760975
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 765791
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 750631
+    warnings: ''
+    pause_after_mm: []
+- file: working_3.3mf
+  sha256: 1c0deb96f97e3d1d46f73d23468ece0051fc077d812f799c34295c233b44fc1f
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 743081
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 757162
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 777787
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 785736
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 809060
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 538915
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 614213
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 611155
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 638670
+    warnings: ''
+    pause_after_mm: []
+- file: working_4.3mf
+  sha256: f2fe9ba7e5bee2843a988afc893f6a2d19f06bdae98a49a6a94c606ad0aa2006
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 625884
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 897100
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 913970
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 914588
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1238906
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1250448
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1308608
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 871739
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 930847
+    warnings: ''
+    pause_after_mm: []
+- file: working_5.3mf
+  sha256: 767fb158e0c64010ac293aceb4c8b68da3cc2d954836773cea1ed2482fedbda7
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 932781
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 935590
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 938529
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1296896
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1276284
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1294423
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1301825
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1289011
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1286488
+    warnings: ''
+    pause_after_mm: []
+- file: working_6.3mf
+  sha256: 90a3bf0f9016c82ee4b6023cf94cb18207efb69db297782729915dde5ca112c7
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1429982
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1445684
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1460968
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1449600
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1437596
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1468214
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1488010
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1519729
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1574095
+    warnings: ''
+    pause_after_mm: []
+- file: working_7.3mf
+  sha256: 1ae6086a36d9d35a10c650eb5d7b1821c1e923a24efb05a4605ff1f861ed27f1
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1031939
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1154711
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1141510
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1194128
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1158727
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1606586
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1631157
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1650843
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 262459
+    warnings: ''
+    pause_after_mm: []
+- file: working_8.3mf
+  sha256: 51c753b8c7e3caa3164009dc437a658b2325bd2e3726c46a756532490b9e6764
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 278516
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 264295
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 292282
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1331680
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2753459
+    warnings: ''
+    pause_after_mm: []

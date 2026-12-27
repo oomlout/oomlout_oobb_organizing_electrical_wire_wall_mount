@@ -1,0 +1,44 @@
+[
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_7_height_12_mm_depth_6_wire_10_spacing_7_wire_diameter_extra",
+    "index": 1,
+    "role": "base",
+    "name": "Wall base",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/4l8c8w_1",
+      "bip": "https://oom.lt/bip/interest_armed_brief_dial_1",
+      "md5": "https://oom.lt/md5/75a178_1",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_7_height_12_mm_depth_6_wire_10_spacing_7_wire_diameter_extra_1"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print the base and cover flat with the grooves up. Clear the nut pockets and screw passages. Test the screw length before fitting to the support.",
+    "png_sha256": "587c71657acd6fc01535f594ea4688208394a59db4577847bbe9dcdd83e37f9f",
+    "stl_sha256": "efaf0a1762586e944bf1138944eeeb7e8af9719966932d0f11132c984aab4eda",
+    "scad_sha256": "7ba46df3e8448512f18997b471b6496146322fe651bfa1f12b8fc7a7327271aa"
+  },
+  {
+    "parent": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_7_height_12_mm_depth_6_wire_10_spacing_7_wire_diameter_extra",
+    "index": 2,
+    "role": "cover",
+    "name": "Cover",
+    "folder": "part_2",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/4l8c8w_2",
+      "bip": "https://oom.lt/bip/interest_armed_brief_dial_2",
+      "md5": "https://oom.lt/md5/75a178_2",
+      "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_7_height_12_mm_depth_6_wire_10_spacing_7_wire_diameter_extra_2"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "usage": "Print the base and cover flat with the grooves up. Clear the nut pockets and screw passages. Test the screw length before fitting to the support.",
+    "png_sha256": "6ddc4d56b8026468ec90990ff6ed887d90269a5e13ad72d9c3812a89da8abec6",
+    "stl_sha256": "b474a578eefe83f57d851313d6b234c6cd60976ecd32ff2ee58ffa4f18f9850e",
+    "scad_sha256": "ed14c58b0ad31f18436b7008eacc371a13c11e992234b9a5bf632872a385b75f"
+  }
+]

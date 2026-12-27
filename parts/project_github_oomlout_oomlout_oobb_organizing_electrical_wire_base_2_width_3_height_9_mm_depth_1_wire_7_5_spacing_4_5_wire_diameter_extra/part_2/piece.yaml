@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_5_wire_diameter_extra
+index: 2
+role: cover
+name: Cover
+folder: part_2
+step: 3
+links:
+  a: https://oom.lt/a/7geldk_2
+  bip: https://oom.lt/bip/sample_poem_eye_shoe_2
+  md5: https://oom.lt/md5/bf14e1_2
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_5_wire_diameter_extra_2
+quantity: 1
+plate: 1
+filament: 1
+usage: Print the base and cover flat with the grooves up. Clear the nut pockets and
+  screw passages. Test the screw length before fitting to the support.
+png_sha256: ad98f3ed9bd7697bfa7263a859fb2fba820c9e0e5ee24a7346e05955efd26fb6
+stl_sha256: cd63f86e523471da4ac21d08a2600708898a85ed64762d7bbc93e22b15b2db94
+scad_sha256: 29f37db301958db4e54234f3725f5d42328aac105fa74d414bf9c62773fcd835

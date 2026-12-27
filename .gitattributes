@@ -1,0 +1,10 @@
+*.3mf binary
+*.pdf binary
+*.png binary
+*.html text eol=lf
+*.csv text eol=lf
+*.scad text eol=lf
+/parts/project*/3dpr.stl binary
+/parts/project*/part_*/3dpr.stl binary
+/navigation_oobb/project/**/*.stl binary
+/bip_39_wordlist.txt text eol=lf

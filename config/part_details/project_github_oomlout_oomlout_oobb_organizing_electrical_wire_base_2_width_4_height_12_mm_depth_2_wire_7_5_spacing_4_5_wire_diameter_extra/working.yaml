@@ -1,0 +1,19 @@
+kind: base
+width: 2
+height: 4
+depth: 12
+count: 2
+pitch: 7.5
+diameter: 4.5
+flat: false
+printed_pieces:
+- index: 1
+  role: base
+  quantity: 1
+  slot: 1
+  plate: 1
+- index: 2
+  role: cover
+  quantity: 1
+  slot: 1
+  plate: 1

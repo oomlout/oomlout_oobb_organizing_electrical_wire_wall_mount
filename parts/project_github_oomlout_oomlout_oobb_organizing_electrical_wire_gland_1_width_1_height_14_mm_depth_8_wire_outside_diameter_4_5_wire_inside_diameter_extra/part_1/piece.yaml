@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_4_5_wire_inside_diameter_extra
+index: 1
+role: lower
+name: Lower half
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/2bax4l_1
+  bip: https://oom.lt/bip/deputy_icon_dismiss_win_1
+  md5: https://oom.lt/md5/3b4e08_1
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_4_5_wire_inside_diameter_extra_1
+quantity: 1
+plate: 1
+filament: 1
+usage: Print both halves split face down. Check bridging in the bore. The two halves
+  need an external holder to stay together.
+png_sha256: a4235206945dbc7ccb2e7d6f14652a07241268b6ad4791b91694c39246cb2837
+stl_sha256: 894b7d4de4f8f64ef1c41083b112d72324193a135aec5f780f38d49b07b5005e
+scad_sha256: ce6dbf939be4b57474f5afaaced7e74635b31a69187c0965ec45078c8fcc80ec

@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_3_wire_10_spacing_8_wire_diameter_extra
+index: 2
+role: cover
+name: Cover
+folder: part_2
+step: 3
+links:
+  a: https://oom.lt/a/8kxoth_2
+  bip: https://oom.lt/bip/swim_ladder_hard_street_2
+  md5: https://oom.lt/md5/dbef8d_2
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_3_wire_10_spacing_8_wire_diameter_extra_2
+quantity: 1
+plate: 1
+filament: 1
+usage: Print the base and cover flat with the grooves up. Clear the nut pockets and
+  screw passages. Test the screw length before fitting to the support.
+png_sha256: afa327b80cbacd31602f2a582635ee0773abda7a2134b1dfdbd3a8c915bee85b
+stl_sha256: a97f18b6f817c426c7de199b1ead6f57fe6e0121b57ac16998dfe4612aef3ad5
+scad_sha256: 03494912ad4daf11f35a5bf29abb94f734468ba291842808bae17e30b8081860

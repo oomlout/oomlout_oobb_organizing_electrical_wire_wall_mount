@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_8_wire_diameter_extra
+index: 1
+role: base
+name: Wall base
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/6bxvjt_1
+  bip: https://oom.lt/bip/pelican_cradle_tool_law_1
+  md5: https://oom.lt/md5/a2463f_1
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_8_wire_diameter_extra_1
+quantity: 1
+plate: 1
+filament: 1
+usage: Print the base and cover flat with the grooves up. Clear the nut pockets and
+  screw passages. Test the screw length before fitting to the support.
+png_sha256: 0a5a676f8fc06d5c41345e764093ff04d47db19519bd0cae163f7da34377e247
+stl_sha256: 28810a809aa42ab352a18b7f59cc6f59d09428f9620ac7b24b7c2a1089e315b1
+scad_sha256: 4ab133d0aea6bcea8d714b7b28195491ef6054f8a082acf3ce35a4255a08c1a7

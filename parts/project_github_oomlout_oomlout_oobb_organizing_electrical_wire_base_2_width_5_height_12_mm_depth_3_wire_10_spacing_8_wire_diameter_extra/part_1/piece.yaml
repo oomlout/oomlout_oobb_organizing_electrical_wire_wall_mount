@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_3_wire_10_spacing_8_wire_diameter_extra
+index: 1
+role: base
+name: Wall base
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/8kxoth_1
+  bip: https://oom.lt/bip/swim_ladder_hard_street_1
+  md5: https://oom.lt/md5/dbef8d_1
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_3_wire_10_spacing_8_wire_diameter_extra_1
+quantity: 1
+plate: 1
+filament: 1
+usage: Print the base and cover flat with the grooves up. Clear the nut pockets and
+  screw passages. Test the screw length before fitting to the support.
+png_sha256: 6eb5e5705ad526d2931ff0e1146156ecb8cbf563693def90af9f60e68f2f5a3b
+stl_sha256: a3883cd12f658940142ca89f06170522754b327883295ceb55a9a1d6ffd42a08
+scad_sha256: 5034d82e42957445d7f1de57b58ca2c3ca7f222a0ed7b932516f8b8741564a49

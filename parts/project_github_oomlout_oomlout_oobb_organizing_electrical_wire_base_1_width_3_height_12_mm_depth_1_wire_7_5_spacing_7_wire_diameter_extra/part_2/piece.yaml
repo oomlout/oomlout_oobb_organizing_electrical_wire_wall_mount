@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_12_mm_depth_1_wire_7_5_spacing_7_wire_diameter_extra
+index: 2
+role: cover
+name: Cover
+folder: part_2
+step: 3
+links:
+  a: https://oom.lt/a/9te63n_2
+  bip: https://oom.lt/bip/wine_quit_steel_way_2
+  md5: https://oom.lt/md5/fb95fb_2
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_3_height_12_mm_depth_1_wire_7_5_spacing_7_wire_diameter_extra_2
+quantity: 1
+plate: 1
+filament: 1
+usage: Print the base and cover flat with the grooves up. Clear the nut pockets and
+  screw passages. Test the screw length before fitting to the support.
+png_sha256: 0df81c6c3a2132da7013ac269172e8ad431cbca7b0ecc438304889aac2a11937
+stl_sha256: f3d129e1714adb3a42fc191c69d2686c721ec846bd51fbf471a41ee01b2b16b9
+scad_sha256: d20e1a707366a0ea670e1f7ee26ce713dfe2a400a2c03770bb6f61343e77e463

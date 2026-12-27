@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_wire_diameter_extra
+index: 2
+role: cover
+name: Cover
+folder: part_2
+step: 3
+links:
+  a: https://oom.lt/a/5n6bna_2
+  bip: https://oom.lt/bip/mouse_champion_spare_beauty_2
+  md5: https://oom.lt/md5/90a4c3_2
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_7_5_spacing_4_wire_diameter_extra_2
+quantity: 1
+plate: 1
+filament: 1
+usage: Print the base and cover flat with the grooves up. Clear the nut pockets and
+  screw passages. Test the screw length before fitting to the support.
+png_sha256: 31ebc656c030fe1ac8db33f59a09f7c4359f9666329eae4c461142aedce13465
+stl_sha256: 50b51f6be5d7eff5a1d004ab4c2bcd8499e114af472fc2c0345c68f885f5c503
+scad_sha256: 774607397e032cf4acab04ddc7ec44c0d9ab7c8b36717716df1468211423db71

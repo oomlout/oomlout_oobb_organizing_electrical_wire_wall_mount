@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_3_wire_10_spacing_7_wire_diameter_extra
+index: 2
+role: cover
+name: Cover
+folder: part_2
+step: 3
+links:
+  a: https://oom.lt/a/2rm4tk_2
+  bip: https://oom.lt/bip/eight_filter_gun_average_2
+  md5: https://oom.lt/md5/46eacd_2
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_5_height_12_mm_depth_3_wire_10_spacing_7_wire_diameter_extra_2
+quantity: 1
+plate: 1
+filament: 1
+usage: Print the base and cover flat with the grooves up. Clear the nut pockets and
+  screw passages. Test the screw length before fitting to the support.
+png_sha256: 3de21ff0fa203f375300c4a7d982f17e4b59930a4fc5c6cded6da8af8e7efcd8
+stl_sha256: 3f8a927dc3c6e306e8d391502cd7a0cb3cebaa015c8ff3601b4bf750dcc52f3d
+scad_sha256: 295e51885406f708ae1be08402ee3e9a672e0cb1a5541298aa267f357e325a49

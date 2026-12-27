@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_5_wire_diameter_extra
+index: 1
+role: base
+name: Wall base
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/7q9uvn_1
+  bip: https://oom.lt/bip/ship_swamp_tooth_winter_1
+  md5: https://oom.lt/md5/c61b67_1
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_1_width_4_height_12_mm_depth_2_wire_7_5_spacing_5_wire_diameter_extra_1
+quantity: 1
+plate: 1
+filament: 1
+usage: Print the base and cover flat with the grooves up. Clear the nut pockets and
+  screw passages. Test the screw length before fitting to the support.
+png_sha256: 5def9cf8e301eb58ffa8b65d2d23f81b28f382ab69edfb0da08d0624ca4d1c0c
+stl_sha256: b24761573ee6f219181573b53fc4cdbf7edb3e81da028fc0ef6d6f85c68fe2ef
+scad_sha256: 5469a479b582cbf5ae69195215fe1ae5b3a4fe391b5248d29d3e76b5aa485c58

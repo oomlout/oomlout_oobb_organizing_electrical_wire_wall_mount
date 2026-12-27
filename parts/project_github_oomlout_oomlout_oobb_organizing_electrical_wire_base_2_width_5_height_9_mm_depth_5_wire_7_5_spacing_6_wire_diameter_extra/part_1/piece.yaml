@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_5_wire_7_5_spacing_6_wire_diameter_extra
+index: 1
+role: base
+name: Wall base
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/42sa9x_1
+  bip: https://oom.lt/bip/half_work_genius_forest_1
+  md5: https://oom.lt/md5/687fb1_1
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_5_wire_7_5_spacing_6_wire_diameter_extra_1
+quantity: 1
+plate: 1
+filament: 1
+usage: Print the base and cover flat with the grooves up. Clear the nut pockets and
+  screw passages. Test the screw length before fitting to the support.
+png_sha256: f306f284ab7e041361fd0365a47838647b314d37f9e952d0368c5aa197794527
+stl_sha256: 24b01a94c6f4613ae81fff0106403eeaec749329e9deb80663330b0ddd958892
+scad_sha256: 73e7f53d12cb7dcc85fcd22f8088ac625f1a25784144bfb1c29e13e587192a5c

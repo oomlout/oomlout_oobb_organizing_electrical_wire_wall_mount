@@ -1,15 +1,21 @@
 import copy
-import opsc
-import oobb
-import oobb_base
 import yaml
 import os
-import scad_help
+
 
 def main(**kwargs):
     make_scad(**kwargs)
 
 def make_scad(**kwargs):
+    import working_oomp_populate, working_oomp, working_scad
+    working_oomp_populate.main(**kwargs)
+    working_oomp.main(**kwargs)
+    working_scad.main(**kwargs)
+
+
+def legacy_make_scad(**kwargs):
+    # Historical reference for the original project geometry.
+    import scad_help
     parts = []
 
     typ = kwargs.get("typ", "")
@@ -236,6 +242,7 @@ def make_scad(**kwargs):
 
 
 def get_base(thing, **kwargs):
+    import oobb_base
 
     extra = kwargs.get("extra", "")
     if "ninety_degrees" in extra:
@@ -430,7 +437,8 @@ def get_base(thing, **kwargs):
             oobb_base.append_full(thing,**p3)
     return thing
 
-def get_base_gland(thing, **kwargs):     
+def get_base_gland(thing, **kwargs):
+    import oobb_base
     width = kwargs.get("width", 2)
     height = kwargs.get("height", 5)
     pos = kwargs.get("pos", [0, 0, 0])
@@ -536,7 +544,8 @@ def get_base_gland(thing, **kwargs):
 
 
 
-def get_base_ninety_degrees(thing, **kwargs):     
+def get_base_ninety_degrees(thing, **kwargs):
+    import oobb_base
     width = kwargs.get("width", 2)
     height = kwargs.get("height", 5)
     pos = kwargs.get("pos", [0, 0, 0])

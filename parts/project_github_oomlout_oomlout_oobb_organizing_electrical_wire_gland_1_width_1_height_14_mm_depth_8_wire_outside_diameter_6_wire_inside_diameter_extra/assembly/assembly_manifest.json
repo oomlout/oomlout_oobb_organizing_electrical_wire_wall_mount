@@ -1,0 +1,246 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "lower": {
+      "key": "lower",
+      "id": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra/part_1",
+      "name": "Lower half",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "5gp8rn_1",
+      "short_url": "https://oom.lt/a/5gp8rn_1",
+      "short_label": "oom.lt/a/5gp8rn_1",
+      "links": {
+        "a": "https://oom.lt/a/5gp8rn_1",
+        "bip": "https://oom.lt/bip/metal_edge_weird_cup_1",
+        "md5": "https://oom.lt/md5/8c08cb_1",
+        "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra/part_1",
+      "md5": "8c08cbe49ad02f3836f5ab591442b5f7",
+      "plate": 1,
+      "step": 1,
+      "bip_url": "https://oom.lt/bip/metal_edge_weird_cup_1",
+      "md5_url": "https://oom.lt/md5/8c08cb_1",
+      "oomp_url": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra_1"
+    },
+    "upper": {
+      "key": "upper",
+      "id": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra/part_2",
+      "name": "Upper half",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "5gp8rn_2",
+      "short_url": "https://oom.lt/a/5gp8rn_2",
+      "short_label": "oom.lt/a/5gp8rn_2",
+      "links": {
+        "a": "https://oom.lt/a/5gp8rn_2",
+        "bip": "https://oom.lt/bip/metal_edge_weird_cup_2",
+        "md5": "https://oom.lt/md5/8c08cb_2",
+        "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra/part_2",
+      "md5": "8c08cbe49ad02f3836f5ab591442b5f7",
+      "plate": 1,
+      "step": 2,
+      "bip_url": "https://oom.lt/bip/metal_edge_weird_cup_2",
+      "md5_url": "https://oom.lt/md5/8c08cb_2",
+      "oomp_url": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra_2"
+    }
+  },
+  "steps": [
+    {
+      "action": "Place the first half groove up. Lay the cable between the flanges and check that its jacket sits below the edges.",
+      "add": [
+        "lower"
+      ],
+      "title": "Seat the cable",
+      "key": "step_01",
+      "number": 1,
+      "loose_parts": {
+        "lower": 1
+      }
+    },
+    {
+      "action": "Match both flanges and close the halves around the cable. Capture the barrel in a separate 14 mm wide clamp with an 8 mm channel.",
+      "add": [
+        "upper"
+      ],
+      "title": "Pair the halves",
+      "key": "step_02",
+      "number": 2,
+      "loose_parts": {
+        "upper": 1
+      }
+    }
+  ],
+  "printed_keys": [
+    "lower",
+    "upper"
+  ],
+  "configuration_title": "Split insert - 6 mm bore",
+  "physical_item_count": 2,
+  "book": {
+    "cover_title": "Split cable insert",
+    "cover_subtitle": "Split insert - 6 mm bore",
+    "logo_svg": "source_file/oomlout_logo_unshaded_original.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount",
+    "project_name": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra",
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra",
+    "details_title": "Fitting the split insert",
+    "details": [
+      "Print both halves split face down. Check bridging in the bore. The two halves need an external holder to stay together.",
+      "The bore is 6 mm. The 7 mm barrel has a 15 mm span between 12 mm flanges. Minimum nominal wall 0.5 mm. Check the slice and test both halves together.",
+      "1. Place the first half groove up. Lay the cable between the flanges and check that its jacket sits below the edges.",
+      "2. Match both flanges and close the halves around the cable. Capture the barrel in a separate 14 mm wide clamp with an 8 mm channel.",
+      "Orange shows an example cable (5.5 mm diameter). AI-generated CAD illustrations. Physical fit and load capacity are untested."
+    ],
+    "parts_title": "Parts",
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "rear_caption": "Match the flanges",
+    "front_caption": "Cable in the open half",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "intersections_mm3": {
+    "lower/upper": 0.0,
+    "lower/wire": 0,
+    "upper/wire": 0
+  },
+  "sample_cable_mm": 5.5,
+  "source_sha256": {
+    "3dpr.stl": "7f6f66493a1cb71a56bec2ae12919dce4ae2e7bf296cc122ff0d0375eb3a68b6",
+    "part_1/3dpr.stl": "d2978a97d821b12b4c41874b74b0eec40fef4776357cf3603affe667edd9c76e",
+    "part_2/3dpr.stl": "acc7ec19ac55ec3bc27d8a229c6559bdfdc30fe84ff9c63098876758c39396c3",
+    "working.3mf": "ae0941dd60593493a485cf218d179cfc85cda352c40a56abbf312a43da4b37bc"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "lower",
+        "id": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra/part_1",
+        "name": "Lower half",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "5gp8rn_1",
+        "short_url": "https://oom.lt/a/5gp8rn_1",
+        "short_label": "oom.lt/a/5gp8rn_1",
+        "links": {
+          "a": "https://oom.lt/a/5gp8rn_1",
+          "bip": "https://oom.lt/bip/metal_edge_weird_cup_1",
+          "md5": "https://oom.lt/md5/8c08cb_1",
+          "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra/part_1",
+        "md5": "8c08cbe49ad02f3836f5ab591442b5f7",
+        "plate": 1,
+        "step": 1,
+        "bip_url": "https://oom.lt/bip/metal_edge_weird_cup_1",
+        "md5_url": "https://oom.lt/md5/8c08cb_1",
+        "oomp_url": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra_1"
+      },
+      {
+        "key": "upper",
+        "id": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra/part_2",
+        "name": "Upper half",
+        "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "5gp8rn_2",
+        "short_url": "https://oom.lt/a/5gp8rn_2",
+        "short_label": "oom.lt/a/5gp8rn_2",
+        "links": {
+          "a": "https://oom.lt/a/5gp8rn_2",
+          "bip": "https://oom.lt/bip/metal_edge_weird_cup_2",
+          "md5": "https://oom.lt/md5/8c08cb_2",
+          "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra/part_2",
+        "md5": "8c08cbe49ad02f3836f5ab591442b5f7",
+        "plate": 1,
+        "step": 2,
+        "bip_url": "https://oom.lt/bip/metal_edge_weird_cup_2",
+        "md5_url": "https://oom.lt/md5/8c08cb_2",
+        "oomp_url": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_gland_1_width_1_height_14_mm_depth_8_wire_outside_diameter_6_wire_inside_diameter_extra_2"
+      }
+    ],
+    "hardware": []
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 3
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 2
+}

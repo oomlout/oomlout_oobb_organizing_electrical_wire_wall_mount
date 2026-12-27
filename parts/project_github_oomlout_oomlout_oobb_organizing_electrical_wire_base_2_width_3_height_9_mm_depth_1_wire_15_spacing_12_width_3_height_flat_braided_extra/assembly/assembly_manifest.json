@@ -1,0 +1,372 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "base": {
+      "key": "base",
+      "id": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra/part_1",
+      "name": "Wall base",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "ro73na_1",
+      "short_url": "https://oom.lt/a/ro73na_1",
+      "short_label": "oom.lt/a/ro73na_1",
+      "links": {
+        "a": "https://oom.lt/a/ro73na_1",
+        "bip": "https://oom.lt/bip/beauty_okay_truly_lumber_1",
+        "md5": "https://oom.lt/md5/13b33f_1",
+        "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra/part_1",
+      "md5": "13b33fa5c27b1ef9453a53c0efab7839",
+      "plate": 1,
+      "step": 1,
+      "bip_url": "https://oom.lt/bip/beauty_okay_truly_lumber_1",
+      "md5_url": "https://oom.lt/md5/13b33f_1",
+      "oomp_url": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra_1"
+    },
+    "cover": {
+      "key": "cover",
+      "id": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra/part_2",
+      "name": "Cover",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "ro73na_2",
+      "short_url": "https://oom.lt/a/ro73na_2",
+      "short_label": "oom.lt/a/ro73na_2",
+      "links": {
+        "a": "https://oom.lt/a/ro73na_2",
+        "bip": "https://oom.lt/bip/beauty_okay_truly_lumber_2",
+        "md5": "https://oom.lt/md5/13b33f_2",
+        "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra/part_2",
+      "md5": "13b33fa5c27b1ef9453a53c0efab7839",
+      "plate": 1,
+      "step": 3,
+      "bip_url": "https://oom.lt/bip/beauty_okay_truly_lumber_2",
+      "md5_url": "https://oom.lt/md5/13b33f_2",
+      "oomp_url": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra_2"
+    },
+    "bolt": {
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
+      "md5": "e91880b617c6f217bb01f9803b4bc21d",
+      "md5_6_alpha": "93f5sr",
+      "short_url": "https://oom.lt/a/93f5sr",
+      "bip_url": "https://oom.lt/bip/trouble_series_collect_convince",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
+      "record_sha": "f5260dbbdef8a7ccd8150773da07d39a06b19bd0",
+      "key": "bolt",
+      "name": "M3 x 8 countersunk",
+      "quantity": 2,
+      "short_label": "oom.lt/a/93f5sr",
+      "step": 4
+    },
+    "nut": {
+      "id": "hardware_nut_m3",
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5bz",
+      "short_url": "https://oom.lt/a/3vb5bz",
+      "bip_url": "https://oom.lt/bip/glimpse_harvest_shrimp_twenty",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "record_sha": "6f311ae32e3eb2f1c543f1da22aa85b91423647f",
+      "key": "nut",
+      "name": "M3 nut",
+      "quantity": 2,
+      "short_label": "oom.lt/a/3vb5bz",
+      "step": 1
+    },
+    "wall": {
+      "id": "hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_diameter_12_mm_length_screwtite_304FY",
+      "md5": "278a5a541d31c2e7d2a64c3fe3bc308e",
+      "md5_6_alpha": "1jjh6i",
+      "short_url": "https://oom.lt/a/1jjh6i",
+      "bip_url": "https://oom.lt/bip/chest_fan_never_denial",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_diameter_12_mm_length_screwtite_304fy",
+      "record_sha": "e5b6acda6808f3897267691c1844af02b23ede52",
+      "key": "wall",
+      "name": "Wall screw (example)",
+      "quantity": 2,
+      "short_label": "oom.lt/a/1jjh6i",
+      "step": 2
+    }
+  },
+  "steps": [
+    {
+      "action": "Press 2 M3 nuts flush into the rear pockets. Hold them in place while turning the base over.",
+      "add": [
+        "base",
+        "nut"
+      ],
+      "title": "Load the nut pockets",
+      "key": "step_01",
+      "number": 1,
+      "loose_parts": {
+        "base": 1,
+        "nut": 2
+      }
+    },
+    {
+      "action": "Put the back against the support. Use the two countersunk seats 30 mm apart. Select fixings for the support and seat the heads flush.",
+      "add": [
+        "wall"
+      ],
+      "title": "Fix the wall base",
+      "key": "step_02",
+      "number": 2,
+      "loose_parts": {
+        "wall": 2
+      }
+    },
+    {
+      "action": "Lay the cables across the grooves. Lower the cover with its grooves facing the cables. Stop if the faces cannot meet without pinching.",
+      "add": [
+        "cover"
+      ],
+      "title": "Seat the cables",
+      "key": "step_03",
+      "number": 3,
+      "loose_parts": {
+        "cover": 1
+      }
+    },
+    {
+      "action": "Start all 2 M3 x 8 mm countersunk screws. Check thread engagement and rear clearance. Tighten evenly without distorting the cover.",
+      "add": [
+        "bolt"
+      ],
+      "title": "Close the holder",
+      "key": "step_04",
+      "number": 4,
+      "loose_parts": {
+        "bolt": 2
+      }
+    }
+  ],
+  "printed_keys": [
+    "base",
+    "cover"
+  ],
+  "configuration_title": "Straight 2 x 3 x 9 mm deep - 1 x 12 x 3 flat",
+  "physical_item_count": 8,
+  "book": {
+    "cover_title": "Wire wall mount",
+    "cover_subtitle": "Straight 2 x 3 x 9 mm deep - 1 x 12 x 3 flat",
+    "logo_svg": "source_file/oomlout_logo_unshaded_original.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount",
+    "project_name": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra",
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra",
+    "details_title": "Mount the base before closing the clamp",
+    "details": [
+      "Print the base and cover flat with the grooves up. Clear the nut pockets and screw passages. Test the screw length before fitting to the support.",
+      "The nominal 12 x 3 mm openings have rounded corners. Check edge clearance beside the closing screws before tightening.",
+      "1. Press 2 M3 nuts flush into the rear pockets. Hold them in place while turning the base over.",
+      "2. Put the back against the support. Use the two countersunk seats 30 mm apart. Select fixings for the support and seat the heads flush.",
+      "3. Lay the cables across the grooves. Lower the cover with its grooves facing the cables. Stop if the faces cannot meet without pinching.",
+      "4. Start all 2 M3 x 8 mm countersunk screws. Check thread engagement and rear clearance. Tighten evenly without distorting the cover.",
+      "The M3 x 12 mm wall screw is an example only. Match its length and thread to the support.",
+      "Orange shows an example cable (10 x 2 mm flat). AI-generated CAD illustrations. Physical fit and load capacity are untested."
+    ],
+    "parts_title": "Parts",
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "rear_caption": "Rear face with nuts seated",
+    "front_caption": "Cable positions with the cover off",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "intersections_mm3": {
+    "base/cover": 9.473903143468003e-14,
+    "base/wire": 0,
+    "base/nut": 0,
+    "base/bolt": 0,
+    "base/wall": 0,
+    "cover/wire": 0,
+    "cover/nut": 0,
+    "cover/bolt": 0,
+    "cover/wall": 8.881784197001252e-16,
+    "wire/nut": 0,
+    "wire/bolt": 0,
+    "wire/wall": 0,
+    "nut/bolt": 0,
+    "nut/wall": 0,
+    "bolt/wall": 0
+  },
+  "sample_cable_mm": "10 x 2 mm flat",
+  "source_sha256": {
+    "3dpr.stl": "9c153817cbbb1b5d36f40790039cf2bfce2460249b1cf87578ec06ce0b58ca7d",
+    "part_1/3dpr.stl": "1bcd333205197cb1ad9bb06601fa8eae92cb722227488f38dfc24fac46bd5163",
+    "part_2/3dpr.stl": "8545feb8019728bc0600c4d609c124464371cbdef099228e31f2ec7d125534b9",
+    "working.3mf": "0e0aac8ca8a1a100c81a0248be2faad35878f89163aa7ad58fc746bb6806b674"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "base",
+        "id": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra/part_1",
+        "name": "Wall base",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "ro73na_1",
+        "short_url": "https://oom.lt/a/ro73na_1",
+        "short_label": "oom.lt/a/ro73na_1",
+        "links": {
+          "a": "https://oom.lt/a/ro73na_1",
+          "bip": "https://oom.lt/bip/beauty_okay_truly_lumber_1",
+          "md5": "https://oom.lt/md5/13b33f_1",
+          "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra/part_1",
+        "md5": "13b33fa5c27b1ef9453a53c0efab7839",
+        "plate": 1,
+        "step": 1,
+        "bip_url": "https://oom.lt/bip/beauty_okay_truly_lumber_1",
+        "md5_url": "https://oom.lt/md5/13b33f_1",
+        "oomp_url": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra_1"
+      },
+      {
+        "key": "cover",
+        "id": "project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra/part_2",
+        "name": "Cover",
+        "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "ro73na_2",
+        "short_url": "https://oom.lt/a/ro73na_2",
+        "short_label": "oom.lt/a/ro73na_2",
+        "links": {
+          "a": "https://oom.lt/a/ro73na_2",
+          "bip": "https://oom.lt/bip/beauty_okay_truly_lumber_2",
+          "md5": "https://oom.lt/md5/13b33f_2",
+          "oomp": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_organizing_electrical_wire_wall_mount/tree/main/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra/part_2",
+        "md5": "13b33fa5c27b1ef9453a53c0efab7839",
+        "plate": 1,
+        "step": 3,
+        "bip_url": "https://oom.lt/bip/beauty_okay_truly_lumber_2",
+        "md5_url": "https://oom.lt/md5/13b33f_2",
+        "oomp_url": "https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_3_height_9_mm_depth_1_wire_15_spacing_12_width_3_height_flat_braided_extra_2"
+      }
+    ],
+    "hardware": [
+      {
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
+        "md5": "e91880b617c6f217bb01f9803b4bc21d",
+        "md5_6_alpha": "93f5sr",
+        "short_url": "https://oom.lt/a/93f5sr",
+        "bip_url": "https://oom.lt/bip/trouble_series_collect_convince",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
+        "record_sha": "f5260dbbdef8a7ccd8150773da07d39a06b19bd0",
+        "key": "bolt",
+        "name": "M3 x 8 countersunk",
+        "quantity": 2,
+        "short_label": "oom.lt/a/93f5sr",
+        "step": 4
+      },
+      {
+        "id": "hardware_nut_m3",
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5bz",
+        "short_url": "https://oom.lt/a/3vb5bz",
+        "bip_url": "https://oom.lt/bip/glimpse_harvest_shrimp_twenty",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+        "record_sha": "6f311ae32e3eb2f1c543f1da22aa85b91423647f",
+        "key": "nut",
+        "name": "M3 nut",
+        "quantity": 2,
+        "short_label": "oom.lt/a/3vb5bz",
+        "step": 1
+      },
+      {
+        "id": "hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_diameter_12_mm_length_screwtite_304FY",
+        "md5": "278a5a541d31c2e7d2a64c3fe3bc308e",
+        "md5_6_alpha": "1jjh6i",
+        "short_url": "https://oom.lt/a/1jjh6i",
+        "bip_url": "https://oom.lt/bip/chest_fan_never_denial",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_diameter_12_mm_length_screwtite_304fy",
+        "record_sha": "e5b6acda6808f3897267691c1844af02b23ede52",
+        "key": "wall",
+        "name": "Wall screw (example)",
+        "quantity": 2,
+        "short_label": "oom.lt/a/1jjh6i",
+        "step": 2
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 2
+}

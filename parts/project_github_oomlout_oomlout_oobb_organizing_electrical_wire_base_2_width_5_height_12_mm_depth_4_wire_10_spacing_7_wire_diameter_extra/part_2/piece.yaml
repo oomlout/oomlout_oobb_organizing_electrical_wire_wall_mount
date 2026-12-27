@@ -1,0 +1,19 @@
+parent: project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_7_wire_diameter_extra
+index: 2
+role: cover
+name: Cover
+folder: part_2
+step: 3
+links:
+  a: https://oom.lt/a/6j683e_2
+  bip: https://oom.lt/bip/polar_ginger_short_weekend_2
+  md5: https://oom.lt/md5/a76c43_2
+  oomp: https://oom.lt/oomp/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_12_mm_depth_4_wire_10_spacing_7_wire_diameter_extra_2
+quantity: 1
+plate: 1
+filament: 1
+usage: Print the base and cover flat with the grooves up. Clear the nut pockets and
+  screw passages. Test the screw length before fitting to the support.
+png_sha256: 11f2f9f1f51792d5743cec4a13418b5da17686b5cfd6d744294c02971afba90b
+stl_sha256: 0ce2f57e1bbc385099908aa1c7014149ada5f2647b3522fbadfcccfbc8062292
+scad_sha256: 83c3118b9acd0260395ed103b9c1472022bcbaa0f2da5bcb047d0b31548da581

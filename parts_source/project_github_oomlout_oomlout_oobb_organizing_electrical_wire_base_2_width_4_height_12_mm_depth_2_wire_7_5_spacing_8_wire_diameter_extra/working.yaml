@@ -1,0 +1,96 @@
+assembly_details:
+  hardware:
+    bolt:
+      name: M3 x 12 countersunk
+      quantity: 2
+      source: bolt12
+    nut:
+      name: M3 nut
+      quantity: 2
+      source: nut
+    wall:
+      name: Wall screw (example)
+      quantity: 2
+      source: wall
+  steps:
+  - action: Press 2 M3 nuts flush into the rear pockets. Hold them in place while
+      turning the base over.
+    add:
+    - base
+    - nut
+    title: Load the nut pockets
+  - action: Put the back against the support. Use the two countersunk seats 45 mm
+      apart. Select fixings for the support and seat the heads flush.
+    add:
+    - wall
+    title: Fix the wall base
+  - action: Lay the cables across the grooves. Lower the cover with its grooves facing
+      the cables. Stop if the faces cannot meet without pinching.
+    add:
+    - cover
+    title: Seat the cables
+  - action: Start all 2 M3 x 12 mm countersunk screws. Check thread engagement and
+      rear clearance. Tighten evenly without distorting the cover.
+    add:
+    - bolt
+    title: Close the holder
+classification: project
+color: oomlout_oobb_organizing_electrical_wire
+depth: 12
+description_extra: 2_wire_7_5_spacing_8_wire_diameter_extra
+description_main: base_2_width_4_height_12_mm_depth
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+height: 4
+manufacturer: ''
+name: base
+oobb_details:
+  count: 2
+  depth: 12
+  diameter: 8
+  flat: false
+  height: 4
+  kind: base
+  pitch: 7.5
+  printed_pieces:
+  - index: 1
+    name: Wall base
+    plate: 1
+    quantity: 1
+    role: base
+    slot: 1
+    source: part_1/3dpr
+  - index: 2
+    name: Cover
+    plate: 1
+    quantity: 1
+    role: cover
+    slot: 1
+    source: part_2/3dpr
+  width: 2
+part_number: ''
+size: oomlout
+taxonomy_1: project
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: github
+taxonomy_3: oomlout
+taxonomy_4: oomlout_oobb_organizing_electrical_wire
+taxonomy_5: base_2_width_4_height_12_mm_depth
+taxonomy_6: 2_wire_7_5_spacing_8_wire_diameter_extra
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+thickness: 12
+type: github
+width: 2
