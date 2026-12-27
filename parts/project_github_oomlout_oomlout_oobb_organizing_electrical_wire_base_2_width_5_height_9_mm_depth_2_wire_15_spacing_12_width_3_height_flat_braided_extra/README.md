@@ -1,7 +1,7 @@
 # Straight 2 x 5 x 9 mm deep - 2 x 12 x 3 flat
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_organizing_electrical_wire_wall_mount/parts/project_github_oomlout_oomlout_oobb_organizing_electrical_wire_base_2_width_5_height_9_mm_depth_2_wire_15_spacing_12_width_3_height_flat_braided_extra/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
 <!-- workshop:end -->
